@@ -1594,7 +1594,7 @@ function achievements() {
     document.getElementById('ach9d').innerHTML = '3.8';
     document.getElementById('ach9p').style.backgroundColor = 'rgb(0, 100, 250)'
     document.getElementById('ach9p').style.width = '800px';
-    document.getElementById('ach9t').innerHTML = 'Completed! (Current average: '+avg20h+', record average: '+localStorage.getItem('ravgh')+')';
+    document.getElementById('ach9t').innerHTML = 'Completed! (Current average: '+avg20+', record average: '+localStorage.getItem('ravg')+')';
     document.getElementById('ach9t').style.color = 'white';
     document.getElementById('ach9r').style.color = 'rgb(0, 100, 250)';
   } else  {
